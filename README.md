@@ -1,8 +1,9 @@
 This web is a 2.0 version of LISA OR LENA.
 
+
 INSTRUCTIONS: 
 
-Open the web The web shows you two deeserts at the same time.
+Open the web The web shows you two desserts at the same time.
 
 
 you have to choose which you like better in the given two.
