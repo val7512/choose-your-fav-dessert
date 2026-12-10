@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<body background="download.jpg" text="brown">
+
+<br><br><br>
+<center>
+  <h1 id="title">Round 1: Pick one dessert !! </h1>
+
+  <div id="box">
+    <img id="pic1" src="1.jpg" width="300" height="420" style="object-fit: cover;" onclick="choose('lisa')">
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    <img id="pic2" src="2.jpg" width="300" height="420" style="object-fit: cover;" onclick="choose('lena')">
+  </div>
+
+  <h1 id="ans"></h1>
+</center>
+
+<script>
+
+var round = 1;
+var lisa = 0;
+var lena = 0;
+
+function choose(person) {
+if (person == "lisa") {
+lisa++;
+} else {
+lena++;
+}
+
+    round++;
+
+if (round == 2) {
+      document.getElementById("title").innerHTML = "Round 2: Pick one dessert!!";
+      document.getElementById("pic1").src = "3.jpg";
+      document.getElementById("pic2").src = "4.jpg";
+    } 
+
+if (round == 3) {
+      document.getElementById("title").innerHTML = "Round 3: Pick one dessert!";
+      document.getElementById("pic1").src = "5.jpg";
+      document.getElementById("pic2").src = "6.jpg";
+    } 
+
+if (round == 4) {
+      document.getElementById("title").innerHTML = "Round 4: Pick one dessert!";
+      document.getElementById("pic1").src = "7.jpg";
+      document.getElementById("pic2").src = "8.jpg";
+    } 
+
+
+
+if (round == 5) {
+document.getElementById("box").style.display = "none";
+document.getElementById("title").innerHTML = "Result:";
+
+if (lisa > lena) {
+
+        document.getElementById("ans").innerHTML = "You are more lisa! your choices were fablulous!!";
+      } else if (lena > lisa) {
+        document.getElementById("ans").innerHTML = "You are more lena!! I totally dig you taste!!";
+      } else {
+        document.getElementById("ans").innerHTML = "You are 50% Lisa and 50% Lena!!! The perfect mix of chocolate and vanilla!! totally love your taste";
+
+      }
+    }
+  }
+</script>
+
+</body>
+</html>
